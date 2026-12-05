@@ -1,0 +1,203 @@
+{
+  "version": "1.2.0",
+  "description": "Achromatic geometric plate archetypes & callout pointers modeled after high-converting e-commerce infographics.",
+  "plates": [
+    {
+      "id": "pill_solid_clean",
+      "family": "pill_badge",
+      "name": {"ru": "Чистый заголовок с иконкой (без фона)", "en": "Clean Heading with Icon"},
+      "semantic_role": "headline",
+      "fallback_role": "value_proposition",
+      "geometry": {"shape": "clean_icon_heading", "border_radius": 0, "border_width": 0, "fill_mode": "transparent", "leading_icon": true, "cut_angle": 0, "pointer_style": "none"},
+      "typography": {"font_family": "Montserrat", "font_weight": 800, "font_size": 30, "sub_font_size": 16, "line_height": 1.15, "uppercase": false},
+      "padding": {"x": 14, "y": 10},
+      "nine_slice": {"left": 16, "right": 16, "top": 12, "bottom": 12},
+      "compatible_with": ["glass_accent_left", "callout_straight_dot", "metric_bold_box", "angled_corner_bottom"]
+    },
+    {
+      "id": "pill_gradient_accent",
+      "family": "pill_badge",
+      "name": {"ru": "Ступенчатая плашка по ширине строк", "en": "Stepped Multi-Line Banner"},
+      "semantic_role": "headline",
+      "fallback_role": "value_proposition",
+      "geometry": {"shape": "stepped_lines", "border_radius": 14, "border_width": 0, "use_gradient": true, "accent_stripe": false, "cut_angle": 0, "pointer_style": "none"},
+      "typography": {"font_family": "Montserrat", "font_weight": 800, "font_size": 30, "sub_font_size": 18, "line_height": 1.16, "uppercase": false},
+      "padding": {"x": 22, "y": 10},
+      "nine_slice": {"left": 24, "right": 24, "top": 14, "bottom": 14},
+      "compatible_with": ["pill_outline_tag", "glass_soft_shadow", "callout_elbow_45", "callout_straight_dot", "icon_bullet_circle", "sku_mono_tag"]
+    },
+    {
+      "id": "pill_outline_tag",
+      "family": "pill_badge",
+      "name": {"ru": "Двухсегментный сплит-бейдж (Premium | Бренд)", "en": "Two-Tone Split Ribbon Badge"},
+      "semantic_role": "brand",
+      "fallback_role": "trust_badge",
+      "geometry": {"shape": "split_banner", "border_radius": 14, "border_width": 1, "leading_icon": true, "accent_stripe": false, "cut_angle": 0, "pointer_style": "none"},
+      "typography": {"font_family": "Montserrat", "font_weight": 700, "font_size": 21, "sub_font_size": 14, "line_height": 1.18, "uppercase": false},
+      "padding": {"x": 20, "y": 11},
+      "nine_slice": {"left": 22, "right": 22, "top": 12, "bottom": 12},
+      "compatible_with": ["pill_gradient_accent", "angled_corner_bottom", "glass_header_card", "callout_straight_dot"]
+    },
+    {
+      "id": "angled_corner_bottom",
+      "family": "angled_corner_block",
+      "name": {"ru": "Светлый чип с верхней акцентной полосой", "en": "Floating Chip with Top Accent"},
+      "semantic_role": "feature",
+      "fallback_role": "value_proposition",
+      "geometry": {"shape": "floating_accent_chip", "border_radius": 14, "border_width": 0, "header_band": true, "accent_stripe": false, "cut_angle": 0, "pointer_style": "none"},
+      "typography": {"font_family": "Inter", "font_weight": 700, "font_size": 21, "sub_font_size": 15, "line_height": 1.2, "uppercase": false},
+      "padding": {"x": 22, "y": 14},
+      "nine_slice": {"left": 24, "right": 24, "top": 16, "bottom": 16},
+      "compatible_with": ["pill_outline_tag", "pill_solid_clean", "callout_straight_dot", "metric_bold_box"]
+    },
+    {
+      "id": "angled_ribbon_banner",
+      "family": "angled_corner_block",
+      "name": {"ru": "Диагональная лента-акцент", "en": "Diagonal Ribbon Banner"},
+      "semantic_role": "headline",
+      "fallback_role": "value_proposition",
+      "geometry": {"shape": "parallelogram", "border_radius": 4, "border_width": 0, "cut_angle": 16, "accent_stripe": true, "pointer_style": "none"},
+      "typography": {"font_family": "Oswald", "font_weight": 700, "font_size": 28, "sub_font_size": 16, "line_height": 1.15, "uppercase": true},
+      "padding": {"x": 28, "y": 14},
+      "nine_slice": {"left": 30, "right": 30, "top": 16, "bottom": 16},
+      "compatible_with": ["sku_mono_tag", "glass_soft_shadow", "callout_elbow_45", "icon_bullet_circle"]
+    },
+    {
+      "id": "angled_dual_stack",
+      "family": "angled_corner_block",
+      "name": {"ru": "Техно-блок со срезанными углами", "en": "Chamfered Tech Block"},
+      "semantic_role": "feature",
+      "fallback_role": "value_proposition",
+      "geometry": {"shape": "chamfered_rect", "border_radius": 8, "border_width": 1.5, "cut_angle": 14, "accent_stripe": true, "pointer_style": "none"},
+      "typography": {"font_family": "Montserrat", "font_weight": 700, "font_size": 21, "sub_font_size": 15, "line_height": 1.2, "uppercase": false},
+      "padding": {"x": 22, "y": 14},
+      "nine_slice": {"left": 24, "right": 24, "top": 16, "bottom": 16},
+      "compatible_with": ["pill_solid_clean", "metric_bold_box", "callout_compact_pin"]
+    },
+    {
+      "id": "glass_accent_left",
+      "family": "glass_card",
+      "name": {"ru": "Светлая плашка с боковой акцентной полосой", "en": "Soft Card with Side Accent"},
+      "semantic_role": "feature",
+      "fallback_role": "value_proposition",
+      "geometry": {"shape": "floating_accent_chip", "border_radius": 14, "border_width": 0, "accent_stripe": true, "cut_angle": 0, "pointer_style": "none"},
+      "typography": {"font_family": "Inter", "font_weight": 700, "font_size": 20, "sub_font_size": 15, "line_height": 1.22, "uppercase": false},
+      "padding": {"x": 22, "y": 14},
+      "nine_slice": {"left": 24, "right": 20, "top": 16, "bottom": 16},
+      "compatible_with": ["pill_solid_clean", "metric_bold_box", "callout_straight_dot", "sku_mono_tag"]
+    },
+    {
+      "id": "glass_header_card",
+      "family": "glass_card",
+      "name": {"ru": "Карточка с цветной шапкой-заголовком", "en": "Card with Colored Header Band"},
+      "semantic_role": "feature",
+      "fallback_role": "value_proposition",
+      "geometry": {"shape": "rounded_rect", "border_radius": 16, "border_width": 1, "fill_mode": "frosted_glass", "header_band": true, "cut_angle": 0, "pointer_style": "none"},
+      "typography": {"font_family": "Montserrat", "font_weight": 700, "font_size": 21, "sub_font_size": 15, "line_height": 1.22, "uppercase": false},
+      "padding": {"x": 22, "y": 16},
+      "nine_slice": {"left": 22, "right": 22, "top": 36, "bottom": 18},
+      "compatible_with": ["pill_outline_tag", "icon_bullet_circle", "callout_elbow_45"]
+    },
+    {
+      "id": "glass_soft_shadow",
+      "family": "glass_card",
+      "name": {"ru": "Матовая карточка с мягкой тенью", "en": "Soft Shadow Matte Card"},
+      "semantic_role": "headline",
+      "fallback_role": "value_proposition",
+      "geometry": {"shape": "rounded_rect", "border_radius": 18, "border_width": 1, "fill_mode": "frosted_glass", "shadow": true, "cut_angle": 0, "pointer_style": "none"},
+      "typography": {"font_family": "Roboto", "font_weight": 700, "font_size": 24, "sub_font_size": 16, "line_height": 1.2, "uppercase": false},
+      "padding": {"x": 22, "y": 14},
+      "nine_slice": {"left": 22, "right": 22, "top": 18, "bottom": 18},
+      "compatible_with": ["pill_gradient_accent", "angled_ribbon_banner", "icon_bullet_circle", "callout_compact_pin"]
+    },
+    {
+      "id": "callout_straight_dot",
+      "family": "callout_pointer",
+      "name": {"ru": "Выноска-полка с ломаной линией и точкой", "en": "Underline Shelf Callout with Dot"},
+      "semantic_role": "callout",
+      "fallback_role": "feature",
+      "geometry": {"shape": "underline_leader_dot", "border_radius": 0, "border_width": 2, "pointer_style": "elbow_45_dot", "cut_angle": 0},
+      "typography": {"font_family": "Inter", "font_weight": 700, "font_size": 20, "sub_font_size": 14, "line_height": 1.18, "uppercase": false},
+      "padding": {"x": 10, "y": 8},
+      "nine_slice": {"left": 12, "right": 12, "top": 10, "bottom": 10},
+      "compatible_with": ["pill_solid_clean", "pill_outline_tag", "angled_corner_bottom", "glass_accent_left"]
+    },
+    {
+      "id": "callout_elbow_45",
+      "family": "callout_pointer",
+      "name": {"ru": "Выноска в мягкой плашке со стрелкой-точкой", "en": "Soft Box Callout with Pointer Dot"},
+      "semantic_role": "callout",
+      "fallback_role": "feature",
+      "geometry": {"shape": "floating_accent_chip", "border_radius": 12, "border_width": 1, "pointer_style": "elbow_45_dot", "cut_angle": 0},
+      "typography": {"font_family": "Montserrat", "font_weight": 600, "font_size": 19, "sub_font_size": 14, "line_height": 1.18, "uppercase": false},
+      "padding": {"x": 18, "y": 11},
+      "nine_slice": {"left": 18, "right": 18, "top": 12, "bottom": 12},
+      "compatible_with": ["pill_gradient_accent", "angled_ribbon_banner", "glass_header_card", "metric_bold_box"]
+    },
+    {
+      "id": "callout_compact_pin",
+      "family": "callout_pointer",
+      "name": {"ru": "Прямой указатель узла с кольцом", "en": "Direct Node Pin Pointer"},
+      "semantic_role": "callout",
+      "fallback_role": "feature",
+      "geometry": {"shape": "underline_leader_dot", "border_radius": 0, "border_width": 2, "pointer_style": "straight_dot", "cut_angle": 0},
+      "typography": {"font_family": "Roboto", "font_weight": 700, "font_size": 19, "sub_font_size": 14, "line_height": 1.15, "uppercase": false},
+      "padding": {"x": 10, "y": 8},
+      "nine_slice": {"left": 12, "right": 12, "top": 10, "bottom": 10},
+      "compatible_with": ["angled_dual_stack", "glass_soft_shadow", "metric_bold_box"]
+    },
+    {
+      "id": "metric_bold_box",
+      "family": "metric_badge",
+      "name": {"ru": "Крупный KPI-акцент с подписью (1 шт)", "en": "Hero KPI Counter with Caption"},
+      "semantic_role": "metric",
+      "fallback_role": "trust_badge",
+      "geometry": {"shape": "kpi_metric_hero", "border_radius": 0, "border_width": 0, "cut_angle": 0, "pointer_style": "none"},
+      "typography": {"font_family": "Montserrat", "font_weight": 800, "font_size": 46, "sub_font_size": 18, "line_height": 1.05, "uppercase": false},
+      "padding": {"x": 12, "y": 8},
+      "nine_slice": {"left": 12, "right": 12, "top": 10, "bottom": 10},
+      "compatible_with": ["pill_solid_clean", "angled_corner_bottom", "glass_accent_left", "callout_elbow_45"]
+    },
+    {
+      "id": "icon_bullet_circle",
+      "family": "icon_bullet",
+      "name": {"ru": "Пункт с круглой векторной иконкой", "en": "Circle Icon Spec Row"},
+      "semantic_role": "feature",
+      "fallback_role": "trust_badge",
+      "geometry": {"shape": "circle_icon_spec", "border_radius": 14, "border_width": 2, "leading_icon": true, "cut_angle": 0, "pointer_style": "none"},
+      "typography": {"font_family": "Inter", "font_weight": 700, "font_size": 20, "sub_font_size": 14, "line_height": 1.2, "uppercase": false},
+      "padding": {"x": 14, "y": 10},
+      "nine_slice": {"left": 48, "right": 16, "top": 12, "bottom": 12},
+      "compatible_with": ["pill_gradient_accent", "angled_ribbon_banner", "glass_header_card", "glass_soft_shadow"]
+    },
+    {
+      "id": "sku_mono_tag",
+      "family": "icon_bullet",
+      "name": {"ru": "Чистая строка характеристики (Модель / Артикул)", "en": "Clean Spec Text Line"},
+      "semantic_role": "sku",
+      "fallback_role": "trust_badge",
+      "geometry": {"shape": "clean_icon_heading", "border_radius": 0, "border_width": 0, "leading_icon": false, "cut_angle": 0, "pointer_style": "none"},
+      "typography": {"font_family": "Inter", "font_weight": 600, "font_size": 20, "sub_font_size": 14, "line_height": 1.15, "uppercase": false},
+      "padding": {"x": 10, "y": 6},
+      "nine_slice": {"left": 12, "right": 12, "top": 8, "bottom": 8},
+      "compatible_with": ["angled_ribbon_banner", "glass_accent_left", "pill_solid_clean"]
+    }
+  ],
+  "slide_presets": [
+    {
+      "preset_id": "hero_clean_impact",
+      "name": {"ru": "Витринный акцент (Заголовок + Бренд/Качество + Метрика)", "en": "Hero Impact Combo"},
+      "plate_ids": ["pill_gradient_accent", "pill_outline_tag", "metric_bold_box"]
+    },
+    {
+      "preset_id": "tech_anatomy_callouts",
+      "name": {"ru": "Анатомия и узлы (Угловой блок + 2 выносных указателя)", "en": "Anatomy & Callouts Combo"},
+      "plate_ids": ["angled_corner_bottom", "callout_straight_dot", "callout_straight_dot", "sku_mono_tag"]
+    },
+    {
+      "preset_id": "editorial_glass_grid",
+      "name": {"ru": "Стеклянная сетка преимуществ (3 карточки + тег категории)", "en": "Editorial Glass Grid"},
+      "plate_ids": ["pill_solid_clean", "glass_accent_left", "glass_accent_left", "glass_accent_left"]
+    }
+  ]
+}
