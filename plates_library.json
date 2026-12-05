@@ -1,0 +1,155 @@
+{
+  "version": "2.0.0",
+  "description": "Studio parametric designer plates & mirrorable anatomical node callout.",
+  "plates": [
+    {
+      "id": "studio_glass_hero",
+      "family": "glass_card",
+      "name": {"ru": "Стеклянная студийная плашка с бликом", "en": "Frosted Studio Glass Card"},
+      "semantic_role": "headline",
+      "fallback_role": "value_proposition",
+      "geometry": {"shape": "studio_glass", "border_radius": 18, "border_width": 1.5, "use_gradient": true, "glass_highlight": true, "shadow": true, "icon_name": "sparkles", "pointer_style": "none"},
+      "typography": {"font_family": "Montserrat", "font_weight": 800, "font_size": 28, "line_height": 1.16, "uppercase": false},
+      "padding": {"x": 22, "y": 14},
+      "compatible_with": ["studio_icon_pill", "studio_accent_card", "callout_leader_dot", "studio_trust_badge", "studio_sku_chip"]
+    },
+    {
+      "id": "studio_gradient_pill",
+      "family": "pill_badge",
+      "name": {"ru": "Объёмная градиентная капсула", "en": "3D Gradient Pill Badge"},
+      "semantic_role": "headline",
+      "fallback_role": "value_proposition",
+      "geometry": {"shape": "studio_pill", "border_radius": 999, "border_width": 1, "use_gradient": true, "glass_highlight": true, "shadow": true, "icon_name": "zap", "pointer_style": "none"},
+      "typography": {"font_family": "Montserrat", "font_weight": 800, "font_size": 26, "line_height": 1.15, "uppercase": false},
+      "padding": {"x": 26, "y": 14},
+      "compatible_with": ["studio_trust_badge", "studio_soft_card", "callout_leader_dot", "studio_sku_chip"]
+    },
+    {
+      "id": "studio_trust_badge",
+      "family": "pill_badge",
+      "name": {"ru": "Бейдж гарантии со щитом", "en": "Shield Guarantee Badge"},
+      "semantic_role": "brand",
+      "fallback_role": "trust_badge",
+      "geometry": {"shape": "studio_badge", "border_radius": 14, "border_width": 1.5, "use_gradient": true, "glass_highlight": true, "shadow": true, "icon_name": "shield", "pointer_style": "none"},
+      "typography": {"font_family": "Montserrat", "font_weight": 700, "font_size": 20, "line_height": 1.18, "uppercase": false},
+      "padding": {"x": 18, "y": 11},
+      "compatible_with": ["studio_glass_hero", "studio_gradient_pill", "studio_accent_card", "callout_leader_dot"]
+    },
+    {
+      "id": "studio_award_ribbon",
+      "family": "pill_badge",
+      "name": {"ru": "Премиум-шильдик с медалью", "en": "Award Medal Ribbon Plate"},
+      "semantic_role": "brand",
+      "fallback_role": "trust_badge",
+      "geometry": {"shape": "studio_badge", "border_radius": 16, "border_width": 1.5, "use_gradient": true, "glass_highlight": true, "shadow": true, "icon_name": "award", "pointer_style": "none"},
+      "typography": {"font_family": "Montserrat", "font_weight": 700, "font_size": 21, "line_height": 1.18, "uppercase": false},
+      "padding": {"x": 20, "y": 12},
+      "compatible_with": ["studio_soft_card", "studio_metric_glow", "callout_leader_dot"]
+    },
+    {
+      "id": "studio_accent_card",
+      "family": "glass_card",
+      "name": {"ru": "Карточка с боковым градиентным акцентом", "en": "Side Accent Gradient Card"},
+      "semantic_role": "feature",
+      "fallback_role": "value_proposition",
+      "geometry": {"shape": "studio_card", "border_radius": 16, "border_width": 1, "accent_stripe": true, "glass_highlight": true, "shadow": true, "icon_name": "check", "pointer_style": "none"},
+      "typography": {"font_family": "Inter", "font_weight": 700, "font_size": 20, "line_height": 1.2, "uppercase": false},
+      "padding": {"x": 20, "y": 14},
+      "compatible_with": ["studio_glass_hero", "studio_trust_badge", "callout_leader_dot", "studio_sku_chip"]
+    },
+    {
+      "id": "studio_header_card",
+      "family": "glass_card",
+      "name": {"ru": "Карточка с верхней цветной шапкой", "en": "Top Header Accent Card"},
+      "semantic_role": "feature",
+      "fallback_role": "value_proposition",
+      "geometry": {"shape": "studio_card", "border_radius": 16, "border_width": 1, "header_band": true, "shadow": true, "icon_name": "star", "pointer_style": "none"},
+      "typography": {"font_family": "Montserrat", "font_weight": 700, "font_size": 20, "line_height": 1.2, "uppercase": false},
+      "padding": {"x": 20, "y": 15},
+      "compatible_with": ["studio_gradient_pill", "studio_award_ribbon", "callout_leader_dot"]
+    },
+    {
+      "id": "studio_soft_card",
+      "family": "glass_card",
+      "name": {"ru": "Мягкая студийная карточка с тенью", "en": "Soft Shadow Studio Card"},
+      "semantic_role": "feature",
+      "fallback_role": "value_proposition",
+      "geometry": {"shape": "studio_card", "border_radius": 18, "border_width": 1, "use_gradient": true, "shadow": true, "icon_name": "settings", "pointer_style": "none"},
+      "typography": {"font_family": "Inter", "font_weight": 700, "font_size": 20, "line_height": 1.2, "uppercase": false},
+      "padding": {"x": 22, "y": 14},
+      "compatible_with": ["studio_gradient_pill", "studio_award_ribbon", "studio_sku_chip"]
+    },
+    {
+      "id": "studio_kit_badge",
+      "family": "icon_bullet",
+      "name": {"ru": "Плашка комплектации с иконкой", "en": "Package Kit Icon Plate"},
+      "semantic_role": "feature",
+      "fallback_role": "trust_badge",
+      "geometry": {"shape": "studio_badge", "border_radius": 14, "border_width": 1.5, "use_gradient": true, "shadow": true, "icon_name": "package", "pointer_style": "none"},
+      "typography": {"font_family": "Inter", "font_weight": 700, "font_size": 20, "line_height": 1.2, "uppercase": false},
+      "padding": {"x": 18, "y": 12},
+      "compatible_with": ["studio_glass_hero", "studio_soft_card", "callout_leader_dot"]
+    },
+    {
+      "id": "studio_metric_glow",
+      "family": "metric_badge",
+      "name": {"ru": "Акцентная карточка ключевого параметра", "en": "Hero Metric Glow Plate"},
+      "semantic_role": "metric",
+      "fallback_role": "trust_badge",
+      "geometry": {"shape": "studio_glass", "border_radius": 18, "border_width": 1.5, "use_gradient": true, "glass_highlight": true, "shadow": true, "icon_name": "zap", "pointer_style": "none"},
+      "typography": {"font_family": "Montserrat", "font_weight": 800, "font_size": 26, "line_height": 1.15, "uppercase": false},
+      "padding": {"x": 22, "y": 14},
+      "compatible_with": ["studio_glass_hero", "studio_award_ribbon", "callout_leader_dot"]
+    },
+    {
+      "id": "studio_icon_pill",
+      "family": "icon_bullet",
+      "name": {"ru": "Светлый чип преимущества с иконкой", "en": "Light Icon Feature Chip"},
+      "semantic_role": "feature",
+      "fallback_role": "value_proposition",
+      "geometry": {"shape": "studio_chip", "border_radius": 14, "border_width": 1.5, "glass_highlight": true, "shadow": true, "icon_name": "check", "pointer_style": "none"},
+      "typography": {"font_family": "Inter", "font_weight": 700, "font_size": 20, "line_height": 1.2, "uppercase": false},
+      "padding": {"x": 18, "y": 12},
+      "compatible_with": ["studio_glass_hero", "studio_accent_card", "callout_leader_dot"]
+    },
+    {
+      "id": "studio_sku_chip",
+      "family": "icon_bullet",
+      "name": {"ru": "Тег модели и артикула", "en": "Model & SKU Tag Plate"},
+      "semantic_role": "sku",
+      "fallback_role": "trust_badge",
+      "geometry": {"shape": "studio_chip", "border_radius": 12, "border_width": 1, "shadow": true, "icon_name": "tag", "pointer_style": "none"},
+      "typography": {"font_family": "Inter", "font_weight": 700, "font_size": 19, "line_height": 1.16, "uppercase": false},
+      "padding": {"x": 16, "y": 10},
+      "compatible_with": ["studio_gradient_pill", "studio_accent_card", "studio_soft_card"]
+    },
+    {
+      "id": "callout_leader_dot",
+      "family": "callout_pointer",
+      "name": {"ru": "Анатомическая выноска-полка на узел товара", "en": "Anatomical Node Shelf Callout"},
+      "semantic_role": "callout",
+      "fallback_role": "feature",
+      "geometry": {"shape": "callout_shelf", "border_radius": 12, "border_width": 2, "shadow": true, "pointer_style": "elbow_45_dot", "mirror_pointer": false},
+      "typography": {"font_family": "Inter", "font_weight": 700, "font_size": 20, "line_height": 1.18, "uppercase": false},
+      "padding": {"x": 14, "y": 9},
+      "compatible_with": ["studio_glass_hero", "studio_gradient_pill", "studio_trust_badge", "studio_accent_card", "studio_icon_pill"]
+    }
+  ],
+  "slide_presets": [
+    {
+      "preset_id": "hero_clean_impact",
+      "name": {"ru": "Витринный акцент (Заголовок + Гарантия + Параметр)", "en": "Hero Impact Combo"},
+      "plate_ids": ["studio_glass_hero", "studio_trust_badge", "studio_metric_glow"]
+    },
+    {
+      "preset_id": "tech_anatomy_callouts",
+      "name": {"ru": "Анатомия и узлы (Заголовок + 2 выносных указателя)", "en": "Anatomy & Callouts Combo"},
+      "plate_ids": ["studio_gradient_pill", "callout_leader_dot", "callout_leader_dot", "studio_sku_chip"]
+    },
+    {
+      "preset_id": "editorial_glass_grid",
+      "name": {"ru": "Стеклянная сетка преимуществ (3 карточки + тег)", "en": "Editorial Glass Grid"},
+      "plate_ids": ["studio_glass_hero", "studio_accent_card", "studio_icon_pill", "studio_kit_badge"]
+    }
+  ]
+}
